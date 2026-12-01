@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panificadora Patrícia · Balneário Piçarras, desde 1984</title>
+<meta name="description" content="Panificadora Patrícia: pães, rosca de polvilho, cucas, bolos, tortas, salgados e café colonial em Balneário Piçarras (SC). Desde 1984.">
+<meta property="og:title" content="Panificadora Patrícia · desde 1984">
+<meta property="og:description" content="Pães, bolos, salgados e café colonial em Balneário Piçarras (SC).">
+<meta property="og:image" content="https://atosmilla.github.io/panificadora-patricia/img/logo.png">
+<meta name="theme-color" content="#17110d">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--preto:#17110d;--ouro:#d9a520;--ouro-claro:#f6d365;--telha:#8e3b2a;--creme:#fbf6ec;--texto:#33261d;--suave:#74625a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Nunito Sans",system-ui,sans-serif;color:var(--texto);background:var(--creme);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:20;background:var(--preto);border-bottom:2px solid var(--ouro)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:"Playfair Display",serif;font-weight:800;font-size:1.05rem;line-height:1.2}
+.marca img{width:52px;height:47px;object-fit:contain;background:#fff;border-radius:10px}
+.marca small{display:block;font-family:"Dancing Script",cursive;color:var(--ouro-claro);font-size:.95rem}
+nav{display:flex;gap:22px}
+nav a{color:#f3e9d8;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--ouro-claro)}
+@media(max-width:820px){nav{display:none}}
+
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:13px 24px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.btn-ouro{background:linear-gradient(120deg,#c8911a,var(--ouro-claro),#c8911a);color:var(--preto)}
+.btn-linha{border:2px solid var(--ouro);color:var(--ouro-claro)}
+.btn-telha{background:var(--telha);color:#fff}
+
+.hero{background:radial-gradient(circle at 78% 40%,#4a3217 0,var(--preto) 62%);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.desde{font-family:"Dancing Script",cursive;color:var(--ouro-claro);font-size:1.9rem}
+h1{font-size:clamp(2.4rem,6.5vw,4.4rem);margin:4px 0 16px}
+.hero p.sub{font-size:1.15rem;color:#e9dcc7;max-width:34ch}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
+.status{display:inline-flex;align-items:center;gap:9px;font-weight:600;color:#e9dcc7;flex-wrap:wrap}
+.status i{width:10px;height:10px;border-radius:50%;background:#999;flex:none}
+.status.aberto i{background:#4cd07d;animation:pulso 2s infinite}
+.status.fechado i{background:#e2655a}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(76,208,125,.7)}100%{box-shadow:0 0 0 10px rgba(76,208,125,0)}}
+
+.selo{position:relative;justify-self:center;width:min(400px,100%)}
+.selo .cartao{background:#fff;border-radius:40px;padding:18px;border:4px solid var(--ouro);box-shadow:0 24px 60px rgba(0,0,0,.5);animation:flutua 6s ease-in-out infinite}
+@keyframes flutua{50%{transform:translateY(-10px)}}
+.vapor{position:absolute;top:-34px;left:50%;width:120px;height:70px;transform:translateX(-50%);pointer-events:none}
+.vapor span{position:absolute;bottom:0;width:14px;height:44px;border-radius:50%;background:rgba(255,255,255,.55);filter:blur(7px);opacity:0;animation:sobe 3.6s ease-in infinite}
+.vapor span:nth-child(1){left:20px}
+.vapor span:nth-child(2){left:54px;animation-delay:1.2s}
+.vapor span:nth-child(3){left:88px;animation-delay:2.4s}
+@keyframes sobe{0%{opacity:0;transform:translateY(20px) scaleX(1)}35%{opacity:.9}100%{opacity:0;transform:translateY(-45px) scaleX(2.2)}}
+@media(max-width:820px){.hero{padding:34px 0 48px;text-align:center}.hero .wrap{grid-template-columns:1fr}.selo{order:-1;width:min(260px,80%)}.hero p.sub{margin-inline:auto}.botoes{justify-content:center}}
+
+.faixa{background:var(--ouro);color:var(--preto);overflow:hidden;white-space:nowrap;font-weight:800;padding:11px 0}
+.faixa div{display:inline-block;animation:corre 30s linear infinite}
+.faixa span{padding:0 18px}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+section{padding:68px 0}
+.titulo{text-align:center;max-width:640px;margin:0 auto 38px}
+.titulo em{display:block;font-family:"Dancing Script",cursive;font-style:normal;color:var(--telha);font-size:1.6rem}
+h2{font-size:clamp(1.8rem,4.2vw,2.6rem)}
+.titulo p{color:var(--suave);margin-top:10px}
+
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.item{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(60,35,15,.09)}
+.item .foto{aspect-ratio:4/3;overflow:hidden}
+.item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.item:hover img{transform:scale(1.07)}
+.item div.txt{padding:18px 20px 22px}
+.item h3{font-size:1.25rem;margin-bottom:4px}
+.item p{color:var(--suave);font-size:.96rem}
+
+.cardapio{background:var(--preto);color:#fff}
+.cardapio .titulo em{color:var(--ouro-claro)}
+.cardapio .titulo p{color:#cdbfae}
+.quadro{border:2px solid var(--ouro);border-radius:22px;padding:34px clamp(18px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px}
+.quadro h3{color:var(--ouro-claro);font-size:1.3rem;margin-bottom:10px;border-bottom:1px solid #4d3b25;padding-bottom:8px}
+.quadro ul{list-style:none}
+.quadro li{padding:6px 0;border-bottom:1px dashed #3a2d1f}
+.cardapio .pe{text-align:center;margin-top:30px}
+.cardapio .pe p{color:#cdbfae;margin-bottom:16px}
+
+.natal{background:var(--telha);color:#fff}
+.natal .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.natal img{border-radius:20px;width:100%;max-width:420px;justify-self:center;border:4px solid var(--ouro)}
+.natal p{margin:14px 0 24px;font-size:1.1rem;color:#fbe9e2}
+@media(max-width:760px){.natal .wrap{grid-template-columns:1fr;text-align:center}}
+
+.nota{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:30px;text-align:center}
+.nota strong{font-family:"Playfair Display",serif;font-size:3rem;line-height:1}
+.nota .estrelas{color:var(--ouro);font-size:1.5rem;letter-spacing:3px}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.galeria figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.galeria figure:hover img{transform:scale(1.07)}
+.galeria figcaption{position:absolute;inset:auto 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-weight:600;font-size:.92rem}
+@media(max-width:640px){.galeria{grid-template-columns:repeat(2,1fr);gap:10px}}
+
+.visite{background:#fff}
+.visite .wrap{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.visite h3{font-size:1.2rem;margin:22px 0 6px;color:var(--telha)}
+.visite h3:first-child{margin-top:0}
+.visite a{color:var(--texto);font-weight:600;overflow-wrap:anywhere}
+.horas{width:100%;border-collapse:collapse;max-width:360px}
+.horas td{padding:6px 0;border-bottom:1px solid #eee2d0}
+.horas td:last-child{text-align:right;font-weight:800}
+.mapa{border:0;width:100%;height:100%;min-height:380px;border-radius:18px}
+@media(max-width:760px){.visite .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--preto);color:#cdbfae;text-align:center;padding:36px 16px 96px;border-top:3px solid var(--ouro)}
+footer img{width:96px;margin:0 auto 12px;background:#fff;border-radius:16px;padding:4px}
+footer a{color:var(--ouro-claro)}
+.zap{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.zap svg{width:32px;height:32px;fill:#fff}
+
+.js .revela{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.js .revela.visivel{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .revela{opacity:1;transform:none}.faixa{white-space:normal;text-align:center}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo"><img src="img/logo.png" alt="Logo da Panificadora Patrícia"><span>Panificadora Patrícia<small>desde 1984</small></span></a>
+    <nav>
+      <a href="#delicias">Delícias</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#visite">Onde estamos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="desde">desde 1984</p>
+        <h1>Panificadora Patrícia</h1>
+        <p class="sub">Pão quentinho, rosca de polvilho, cucas, bolos e café colonial em Balneário Piçarras.</p>
+        <div class="botoes">
+          <a class="btn btn-ouro" href="https://wa.me/5547984650531?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Fazer encomenda</a>
+          <a class="btn btn-linha" href="#cardapio">Ver o cardápio</a>
+        </div>
+        <p class="status" id="status"><i></i><span>Segunda a sábado, das 6h às 20h30</span></p>
+      </div>
+      <div class="selo">
+        <div class="vapor" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="cartao"><img src="img/logo.png" width="600" height="540" alt="Panificadora Patrícia, desde 1984"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="faixa" aria-hidden="true">
+    <div><span>Rosca de polvilho ✦ Cuca ✦ Pão quentinho ✦ Café colonial ✦ Empadão ✦ Naked cake ✦ Orelha de gato ✦ Panettone ✦ Chocottone ✦</span><span>Rosca de polvilho ✦ Cuca ✦ Pão quentinho ✦ Café colonial ✦ Empadão ✦ Naked cake ✦ Orelha de gato ✦ Panettone ✦ Chocottone ✦</span></div>
+  </div>
+
+  <section id="delicias">
+    <div class="wrap">
+      <div class="titulo revela"><em>da nossa casa</em><h2>Delícias da Patrícia</h2><p>Feito para o café da manhã, o café da tarde e a mesa de festa.</p></div>
+      <div class="grade">
+        <article class="item revela"><div class="foto"><img src="img/balcao.jpg" alt="Balcão de pães e salgados da panificadora" loading="lazy"></div><div class="txt"><h3>Pães e salgados</h3><p>Pão quentinho, salgados, empadão e sanduíches no balcão.</p></div></article>
+        <article class="item revela"><div class="foto"><img src="img/mercearia.jpg" alt="Roscas de polvilho e mercearia" loading="lazy"></div><div class="txt"><h3>Rosca de polvilho</h3><p>A tradicional da casa, além da mercearia com bebidas e itens do dia a dia.</p></div></article>
+        <article class="item revela"><div class="foto"><img src="img/bolo-chocolate.jpg" alt="Bolo de chocolate com cobertura" loading="lazy"></div><div class="txt"><h3>Bolos e tortas</h3><p>Bolos recheados, naked cake e tortas para comemorar.</p></div></article>
+        <article class="item revela"><div class="foto"><img src="img/cafe-torta.jpg" alt="Fatia de torta com café e cappuccino" loading="lazy"></div><div class="txt"><h3>Cafeteria</h3><p>Café, cappuccino e uma fatia de torta para sentar sem pressa.</p></div></article>
+        <article class="item revela"><div class="foto"><img src="img/cafe-colonial.jpg" alt="Mesa de café colonial" loading="lazy"></div><div class="txt"><h3>Café colonial</h3><p>Mesa farta com doces e salgados. Consulte os dias pelo WhatsApp.</p></div></article>
+        <article class="item revela"><div class="foto"><img src="img/bolo-flores.jpg" alt="Bolo de festa decorado com flores amarelas" loading="lazy"></div><div class="txt"><h3>Encomendas para festas</h3><p>Bolos decorados para casamento, aniversário e outras datas.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cardapio" id="cardapio">
+    <div class="wrap">
+      <div class="titulo revela"><em>o que tem na casa</em><h2>Cardápio</h2></div>
+      <div class="quadro revela">
+        <div><h3>Padaria</h3><ul><li>Pão quentinho</li><li>Rosca de polvilho</li><li>Pão de polvilho</li><li>Cuca</li><li>Orelha de gato (cueca virada)</li></ul></div>
+        <div><h3>Salgados</h3><ul><li>Salgados variados</li><li>Empadão</li><li>Sanduíches</li><li>Pizza bauru</li></ul></div>
+        <div><h3>Doces e bolos</h3><ul><li>Doces variados</li><li>Tortas</li><li>Bolos recheados</li><li>Naked cake</li><li>Bolos decorados</li></ul></div>
+        <div><h3>Café e mais</h3><ul><li>Café colonial</li><li>Café e cappuccino</li><li>Mercearia</li><li>Panettone e chocottone (Natal)</li></ul></div>
+      </div>
+      <div class="pe revela">
+        <p>Preços e disponibilidade do dia você confirma direto com a gente.</p>
+        <a class="btn btn-ouro" href="https://wa.me/5547984650531?text=Ol%C3%A1!%20Pode%20me%20enviar%20o%20card%C3%A1pio%20com%20os%20pre%C3%A7os%3F" target="_blank" rel="noopener">Pedir o cardápio no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="natal" id="natal">
+    <div class="wrap">
+      <div class="revela">
+        <h2>Natal na Patrícia</h2>
+        <p>Panettone e chocottone para a ceia ou para presentear. Encomende o seu antes das festas.</p>
+        <a class="btn btn-ouro" href="https://wa.me/5547984650531?text=Ol%C3%A1!%20Quero%20encomendar%20panettone%20%2F%20chocottone." target="_blank" rel="noopener">Encomendar panettone</a>
+      </div>
+      <img class="revela" src="img/natal.jpg" alt="Decoração de Natal com placa de café colonial da Panificadora Patrícia" loading="lazy">
+    </div>
+  </section>
+
+  <section id="fotos">
+    <div class="wrap">
+      <div class="titulo revela"><em>passe por aqui</em><h2>Nosso espaço</h2></div>
+      <div class="nota revela"><strong>4,5</strong><div><div class="estrelas" aria-hidden="true">★★★★★</div><div>2.197 avaliações no Google (dezembro de 2026)</div></div></div>
+      <div class="galeria">
+        <figure class="revela"><img src="img/salao.jpg" alt="Salão com mesas da cafeteria" loading="lazy"><figcaption>Salão da cafeteria</figcaption></figure>
+        <figure class="revela"><img src="img/vitrine.jpg" alt="Bancas com produtos embalados" loading="lazy"><figcaption>Fornadas do dia</figcaption></figure>
+        <figure class="revela"><img src="img/bolo-brigadeiro.jpg" alt="Bolo decorado com brigadeiros" loading="lazy"><figcaption>Bolo com brigadeiros</figcaption></figure>
+        <figure class="revela"><img src="img/balcao.jpg" alt="Balcão de atendimento" loading="lazy"><figcaption>Balcão</figcaption></figure>
+        <figure class="revela"><img src="img/cafe-colonial.jpg" alt="Mesa de café colonial com bolos" loading="lazy"><figcaption>Café colonial</figcaption></figure>
+        <figure class="revela"><img src="img/cafe-torta.jpg" alt="Café com torta" loading="lazy"><figcaption>Pausa para o café</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="visite" id="visite">
+    <div class="wrap">
+      <div class="revela">
+        <h2>Onde estamos</h2>
+        <h3>Endereço</h3>
+        <p>Av. Getúlio Vargas, 588 · Santo Antônio<br>Balneário Piçarras · SC · 88380-000</p>
+        <h3>Horário</h3>
+        <table class="horas">
+          <tr><td>Segunda a sábado</td><td>06:00 – 20:30</td></tr>
+          <tr><td>Domingo</td><td>Fechado</td></tr>
+        </table>
+        <h3>Contato</h3>
+        <p>
+          <a href="https://wa.me/5547984650531" target="_blank" rel="noopener">WhatsApp (47) 98465-0531</a><br>
+          <a href="tel:+554733450530">Telefone (47) 3345-0530</a><br>
+          <a href="mailto:panificadorapatricia@gmail.com">panificadorapatricia@gmail.com</a><br>
+          <a href="https://www.facebook.com/panificadorapatricia1984/" target="_blank" rel="noopener">Facebook</a>
+        </p>
+        <h3>Acessibilidade</h3>
+        <p>Entrada, banheiro e estacionamento acessíveis para cadeira de rodas.</p>
+        <p style="margin-top:22px"><a class="btn btn-telha" style="color:#fff" href="https://www.google.com/maps/dir/?api=1&destination=-26.7616667,-48.6844444" target="_blank" rel="noopener">Como chegar</a></p>
+      </div>
+      <iframe class="mapa revela" title="Mapa da Panificadora Patrícia" loading="lazy" src="https://www.google.com/maps?q=Panificadora+Patr%C3%ADcia,+Av.+Get%C3%BAlio+Vargas,+588,+Balne%C3%A1rio+Pi%C3%A7arras&output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/logo.png" alt="">
+  <p><strong>Panificadora Patrícia</strong> · desde 1984</p>
+  <p>Panificação e Mercearia Patrícia · Balneário Piçarras, SC</p>
+</footer>
+
+<a class="zap" href="https://wa.me/5547984650531" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.900 2.900 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.500 11.500 0 0 0 4.400 3.900c1.600.700 2.300.700 3.100.600.500-.100 1.500-.600 1.700-1.200s.200-1.100.1-1.200l-.5-.2z"/></svg>
+</a>
+
+<script>
+(function(){
+  // aberto agora, no horário de Santa Catarina
+  var partes = new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+  var v = {}; partes.forEach(function(p){v[p.type]=p.value});
+  var min = Number(v.hour)*60 + Number(v.minute);
+  var dom = v.weekday === 'Sun';
+  var aberto = !dom && min >= 360 && min < 1230;
+  var texto;
+  if (aberto) texto = 'Aberto agora · fecha às 20h30';
+  else if (!dom && min < 360) texto = 'Fechado agora · abre hoje às 6h';
+  else if (dom || v.weekday === 'Sat') texto = 'Fechado agora · abre segunda às 6h';
+  else texto = 'Fechado agora · abre amanhã às 6h';
+  var s = document.getElementById('status');
+  s.classList.add(aberto ? 'aberto' : 'fechado');
+  s.querySelector('span').textContent = texto;
+
+  // aparecer ao rolar
+  if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    var obs = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll('.revela').forEach(function(el){obs.observe(el)});
+  }
+})();
+</script>
+</body>
+</html>
